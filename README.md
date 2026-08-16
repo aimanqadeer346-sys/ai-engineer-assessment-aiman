@@ -4,7 +4,7 @@ A FastAPI service with a single endpoint, `POST /ask`, that answers natural-lang
 questions about either of two sources:
 
 - an **AI/ML glossary** — a small, hand-curated CSV of ~70 terms and definitions
-  ([app/data/ai_glossary.csv](app/data/ai_glossary.csv))
+  ([app/data/ai-glossary.csv](app/data/ai-glossary.csv))
 - **superheroes** — via the [Superhero API](https://superheroapi.com/)
 
 The bot decides which source(s) a question needs using an LLM call (Groq), gathers
@@ -43,6 +43,11 @@ curl -X POST http://127.0.0.1:8000/ask \
 curl -X POST http://127.0.0.1:8000/ask \
   -H "Content-Type: application/json" \
   -d '{"question": "Explain neural networks and tell me about Iron Man"}'
+
+# Out of scope (neither source applies)
+curl -X POST http://127.0.0.1:8000/ask \
+  -H "Content-Type: application/json" \
+  -d '{"question": "Who is the president of France?"}'
 ```
 
 Every response looks like:

@@ -3,7 +3,7 @@ import re
 from functools import lru_cache
 from pathlib import Path
 
-DATA_PATH = Path(__file__).parent / "data" / "ai_glossary.csv"
+DATA_PATH = Path(__file__).parent / "data" / "ai-glossary.csv"
 
 _STOPWORDS = {
     "what", "is", "a", "an", "the", "of", "in", "on", "for", "to", "and", "or",
