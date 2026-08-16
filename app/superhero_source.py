@@ -14,7 +14,7 @@ async def search_superhero(name: str) -> dict:
     response instead of crashing the whole request."""
     url = f"{settings.superhero_api_base_url}/{settings.superhero_api_token}/search/{name}"
     try:
-        async with httpx.AsyncClient(timeout=10.0) as client:
+        async with httpx.AsyncClient(timeout=10.0, follow_redirects=True) as client:
             response = await client.get(url)
             response.raise_for_status()
     except httpx.HTTPError as exc:
