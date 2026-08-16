@@ -61,6 +61,20 @@ Every response looks like:
 answered from its own knowledge because a lookup wasn't possible), or `none` (question
 was out of scope for both sources).
 
+## Examples
+
+**AI/ML glossary question**
+![AI glossary example](screenshots/AiGlossary.png)
+
+**Superhero question**
+![Superhero example](screenshots/SuperHero.png)
+
+**Both sources at once**
+![Both sources example](screenshots/BothSources.png)
+
+**Out-of-scope question**
+![Out of scope example](screenshots/OutOfScope.png)
+
 ## Tests
 
 ```
